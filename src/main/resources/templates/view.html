@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Consulta</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Detall de la Visita</h1>
+        </div>
+
+        <div class="form-group">
+            <label>ID:</label>
+            <p th:text="${visita.id}"></p>
+        </div>
+
+        <div class="form-group">
+            <label>Pacient:</label>
+            <p th:text="${visita.pacient}"></p>
+        </div>
+
+        <div class="form-group">
+            <label>Metge:</label>
+            <p th:text="${visita.metge}"></p>
+        </div>
+
+        <div class="form-group">
+            <label>Data:</label>
+            <p th:text="${visita.data}"></p>
+        </div>
+
+        <div class="form-group">
+            <label>Diagnòstic:</label>
+            <p th:text="${visita.diagnostic}"></p>
+        </div>
+
+        <a href="/visites/llista" class="btn btn-dark">Tornar</a>
+
+        <div class="footer">
+            <p>&copy; 2026 PratFP</p>
+        </div>
+    </div>
+</body>
+</html>

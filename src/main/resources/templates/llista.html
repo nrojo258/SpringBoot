@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Llista de Visites</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Llista de Visites Mèdiques</h1>
+        </div>
+        
+        <div style="margin: 20px 0;">
+            <a href="/visites/nova" class="btn btn-success">Nova Visita</a>
+            <a href="/visites/" class="btn btn-dark">Inici</a>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Pacient</th>
+                    <th>Metge</th>
+                    <th>Data</th>
+                    <th>Diagnòstic</th>
+                    <th>Accions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="v : ${visites}">
+                    <td th:text="${v.id}"></td>
+                    <td th:text="${v.pacient}"></td>
+                    <td th:text="${v.metge}"></td>
+                    <td th:text="${v.data}"></td>
+                    <td th:text="${v.diagnostic}"></td>
+                    <td>
+                        <a th:href="@{/visites/veure/{id}(id=${v.id})}" class="btn btn-info">Veure</a>
+                        <a th:href="@{/visites/editar/{id}(id=${v.id})}" class="btn btn-warning">Editar</a>
+                        <a th:href="@{/visites/eliminar/{id}(id=${v.id})}" class="btn btn-danger" onclick="return confirm('Eliminar?')">Eliminar</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="footer">
+            <p>&copy; 2026 PratFP</p>
+        </div>
+    </div>
+</body>
+</html>

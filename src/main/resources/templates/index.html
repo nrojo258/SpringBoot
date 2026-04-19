@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+<th:block th:insert="Fragments/head">
+</th:block>
+</head>
+
+<body>
+	<div class="container">
+
+		<th:block th:insert="Fragments/capcelera :: div">
+		</th:block>
+
+		<a href="/escola/CrudAules">Accedir al Crud d'aules</a>
+
+	</div>
+
+	<footer>
+		<th:block th:insert="Fragments/peu :: div">
+		</th:block>
+	</footer>
+
+</body>
+
+</html>
