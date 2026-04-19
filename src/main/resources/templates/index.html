@@ -1,27 +1,21 @@
 <!DOCTYPE html>
-
 <html xmlns:th="http://www.thymeleaf.org">
-
 <head>
-<th:block th:insert="Fragments/head">
-</th:block>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Inici</title>
 </head>
-
 <body>
-	<div class="container">
-
-		<th:block th:insert="Fragments/capcelera :: div">
-		</th:block>
-
-		<a href="/escola/CrudAules">Accedir al Crud d'aules</a>
-
-	</div>
-
-	<footer>
-		<th:block th:insert="Fragments/peu :: div">
-		</th:block>
-	</footer>
-
+    <div class="container">
+        <div class="header">
+            <h1>PratFP - Gestió de Visites Mèdiques</h1>
+        </div>
+        <div style="text-align: center; margin: 50px;">
+            <a href="/visites/llista" class="btn btn-primary">Accedir al CRUD de Visites</a>
+        </div>
+        <div class="footer">
+            <p>&copy; 2026 PratFP. Tots els drets reservats.</p>
+        </div>
+    </div>
 </body>
-
 </html>
